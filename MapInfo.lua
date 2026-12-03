@@ -104,6 +104,7 @@ local function FormatNote(note)
     if not note then return nil end
     return L["MAP_NOTE_" .. strupper(note)] or note
 end
+ns.FormatFishNote = FormatNote
 
 -- Fisch mit erhöhter Mindestfertigkeit noch nicht fangbar?
 local function FishLine(fish, skill)
@@ -116,6 +117,11 @@ local function FishLine(fish, skill)
     if fish.minSkill then
         local color = (skill and skill >= fish.minSkill) and COLOR_GREEN or COLOR_RED
         text = text .. " " .. color .. L.MAP_FISH_FROM:format(fish.minSkill) .. "|r"
+    end
+    -- Eigene Fänge aus dem Fangbuch
+    local caught = ns.GetCatchCount and ns.GetCatchCount(fish.id) or 0
+    if caught > 0 then
+        text = text .. " " .. COLOR_GRAY .. L.MAP_FISH_CAUGHT:format(caught) .. "|r"
     end
     return text
 end

@@ -49,6 +49,8 @@ ns.defaults = {
     showMapInfo = true,
     -- Classic-Clients: Angellehrer, Expertenbuch und Fachmann-Quest auf der Karte markieren
     showTrainers = true,
+    -- Classic-Clients: Fisch-Tooltips (wo er beißt, wie oft gefangen)
+    showFishTooltips = true,
     -- Fischliste im Karten-Panel aufgeklappt
     mapInfoExpanded = false,
     -- Ecke der Karte, an der die Angel-Box sitzt, und ob sie eingeklappt ist
@@ -508,6 +510,7 @@ local equipItem = (C_Item and C_Item.EquipItemByName) or EquipItemByName
 local function GetCharKey()
     return (UnitName("player") or "?") .. "-" .. (GetRealmName() or "?")
 end
+ns.GetCharKey = GetCharKey
 
 local function GetSavedWeapons()
     return EZFishingDB.savedWeapons and EZFishingDB.savedWeapons[GetCharKey()]
@@ -943,6 +946,7 @@ eventFrame:SetScript("OnEvent", function(self, event, arg1, ...)
         ns.InitOptions()
         ns.InitMinimapButton()
         ns.InitMapInfo()
+        ns.InitFishTooltip()
         self:UnregisterEvent("ADDON_LOADED")
     elseif event == "SPELLS_CHANGED" then
         -- Neuer Angel-Rang gelernt (Classic) oder Zauberbuch erst jetzt geladen

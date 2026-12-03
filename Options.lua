@@ -245,6 +245,7 @@ function ns.InitOptions()
     if not ns.IS_RETAIL then
         AddCheckbox("showMapInfo", L.OPT_MAPINFO, L.OPT_MAPINFO_DESC)
         AddCheckbox("showTrainers", L.OPT_TRAINERS, L.OPT_TRAINERS_DESC)
+        AddCheckbox("showFishTooltips", L.OPT_FISH_TOOLTIPS, L.OPT_FISH_TOOLTIPS_DESC)
     end
 
     -- Einholen / WoW-Interaktionseinstellungen

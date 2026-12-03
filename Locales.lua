@@ -2010,6 +2010,119 @@ AddStrings("zhTW", {
     CONTAINER_OPENED = "正在打開：%s – 再次觸發即可拋竿。",
 })
 
+---------------------------------------------------------------------------
+-- Fisch-Tooltips und Fangbuch
+---------------------------------------------------------------------------
+AddStrings("enUS", {
+    OPT_FISH_TOOLTIPS = "Fish tooltips",
+    OPT_FISH_TOOLTIPS_DESC = "Adds to fish tooltips where the fish bites (colored by your skill), how often this character caught it and where it caught it most.",
+    TT_BITES_IN = "Bites in:",
+    TT_MORE_ZONES = "+%d more zones",
+    TT_CAUGHT = "Caught: %d× (this session: %d×)",
+    TT_BEST_ZONE = "Most caught in: %s (%d×)",
+    TT_NOT_CAUGHT = "Not caught yet",
+    MAP_FISH_CAUGHT = "%d× caught",
+})
+
+AddStrings("deDE", {
+    OPT_FISH_TOOLTIPS = "Fisch-Tooltips",
+    OPT_FISH_TOOLTIPS_DESC = "Ergänzt den Tooltip von Fischen: wo der Fisch beißt (eingefärbt nach deiner Fertigkeit), wie oft dieser Charakter ihn gefangen hat und wo am häufigsten.",
+    TT_BITES_IN = "Beißt in:",
+    TT_MORE_ZONES = "+%d weitere Gebiete",
+    TT_CAUGHT = "Gefangen: %d× (diese Sitzung: %d×)",
+    TT_BEST_ZONE = "Am häufigsten in: %s (%d×)",
+    TT_NOT_CAUGHT = "Noch nicht gefangen",
+    MAP_FISH_CAUGHT = "%d× gefangen",
+})
+
+AddStrings("frFR", {
+    OPT_FISH_TOOLTIPS = "Infobulles des poissons",
+    OPT_FISH_TOOLTIPS_DESC = "Ajoute aux infobulles des poissons où ils mordent (en couleur selon votre compétence), combien de fois ce personnage les a pêchés et où le plus souvent.",
+    TT_BITES_IN = "Mord à :",
+    TT_MORE_ZONES = "+%d autres zones",
+    TT_CAUGHT = "Pêché : %d× (cette session : %d×)",
+    TT_BEST_ZONE = "Le plus pêché à : %s (%d×)",
+    TT_NOT_CAUGHT = "Pas encore pêché",
+    MAP_FISH_CAUGHT = "pêché %d×",
+})
+
+AddStrings("esES", {
+    OPT_FISH_TOOLTIPS = "Descripciones de peces",
+    OPT_FISH_TOOLTIPS_DESC = "Añade a la descripción de los peces dónde pican (con color según tu habilidad), cuántas veces los ha pescado este personaje y dónde más.",
+    TT_BITES_IN = "Pica en:",
+    TT_MORE_ZONES = "+%d zonas más",
+    TT_CAUGHT = "Pescado: %d× (esta sesión: %d×)",
+    TT_BEST_ZONE = "Más pescado en: %s (%d×)",
+    TT_NOT_CAUGHT = "Aún no pescado",
+    MAP_FISH_CAUGHT = "pescado %d×",
+})
+
+AddStrings("itIT", {
+    OPT_FISH_TOOLTIPS = "Tooltip dei pesci",
+    OPT_FISH_TOOLTIPS_DESC = "Aggiunge al tooltip dei pesci dove abboccano (colorato in base alla tua abilità), quante volte questo personaggio li ha pescati e dove più spesso.",
+    TT_BITES_IN = "Abbocca in:",
+    TT_MORE_ZONES = "+%d altre zone",
+    TT_CAUGHT = "Pescato: %d× (questa sessione: %d×)",
+    TT_BEST_ZONE = "Pescato di più in: %s (%d×)",
+    TT_NOT_CAUGHT = "Non ancora pescato",
+    MAP_FISH_CAUGHT = "pescato %d×",
+})
+
+AddStrings("ptBR", {
+    OPT_FISH_TOOLTIPS = "Dicas dos peixes",
+    OPT_FISH_TOOLTIPS_DESC = "Acrescenta à dica dos peixes onde eles mordem (com cor conforme sua perícia), quantas vezes este personagem os pescou e onde mais.",
+    TT_BITES_IN = "Morde em:",
+    TT_MORE_ZONES = "+%d outras zonas",
+    TT_CAUGHT = "Pescado: %d× (nesta sessão: %d×)",
+    TT_BEST_ZONE = "Mais pescado em: %s (%d×)",
+    TT_NOT_CAUGHT = "Ainda não pescado",
+    MAP_FISH_CAUGHT = "pescado %d×",
+})
+
+AddStrings("ruRU", {
+    OPT_FISH_TOOLTIPS = "Подсказки к рыбе",
+    OPT_FISH_TOOLTIPS_DESC = "Добавляет в подсказку рыбы, где она клюёт (цвет по вашему навыку), сколько раз этот персонаж её поймал и где чаще всего.",
+    TT_BITES_IN = "Клюёт в:",
+    TT_MORE_ZONES = "+%d других зон",
+    TT_CAUGHT = "Поймано: %d× (за сеанс: %d×)",
+    TT_BEST_ZONE = "Чаще всего в: %s (%d×)",
+    TT_NOT_CAUGHT = "Ещё не поймана",
+    MAP_FISH_CAUGHT = "поймано %d×",
+})
+
+AddStrings("koKR", {
+    OPT_FISH_TOOLTIPS = "물고기 툴팁",
+    OPT_FISH_TOOLTIPS_DESC = "물고기 툴팁에 입질하는 지역(내 기술에 따라 색상 표시), 이 캐릭터가 낚은 횟수, 가장 많이 낚은 지역을 추가합니다.",
+    TT_BITES_IN = "입질 지역:",
+    TT_MORE_ZONES = "+%d개 지역 더",
+    TT_CAUGHT = "낚은 횟수: %d회 (이번 접속: %d회)",
+    TT_BEST_ZONE = "가장 많이 낚은 곳: %s (%d회)",
+    TT_NOT_CAUGHT = "아직 낚지 않음",
+    MAP_FISH_CAUGHT = "%d회 낚음",
+})
+
+AddStrings("zhCN", {
+    OPT_FISH_TOOLTIPS = "鱼类鼠标提示",
+    OPT_FISH_TOOLTIPS_DESC = "在鱼的鼠标提示中显示它在哪里上钩（按你的技能着色）、此角色钓到过多少次以及在哪里钓到最多。",
+    TT_BITES_IN = "上钩地区：",
+    TT_MORE_ZONES = "另有 %d 个地区",
+    TT_CAUGHT = "已钓到：%d 次（本次登录：%d 次）",
+    TT_BEST_ZONE = "钓到最多：%s（%d 次）",
+    TT_NOT_CAUGHT = "尚未钓到",
+    MAP_FISH_CAUGHT = "已钓到 %d 次",
+})
+
+AddStrings("zhTW", {
+    OPT_FISH_TOOLTIPS = "魚類滑鼠提示",
+    OPT_FISH_TOOLTIPS_DESC = "在魚的滑鼠提示中顯示它在哪裡上鉤（依你的技能著色）、此角色釣到過幾次以及在哪裡釣到最多。",
+    TT_BITES_IN = "上鉤地區：",
+    TT_MORE_ZONES = "另有 %d 個地區",
+    TT_CAUGHT = "已釣到：%d 次（本次登入：%d 次）",
+    TT_BEST_ZONE = "釣到最多：%s（%d 次）",
+    TT_NOT_CAUGHT = "尚未釣到",
+    MAP_FISH_CAUGHT = "已釣到 %d 次",
+})
+
 -- Englisch als Basis, danach die Sprache des Clients darüberlegen
 for key, value in pairs(translations.enUS) do
     L[key] = value

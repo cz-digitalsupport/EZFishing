@@ -1,4 +1,4 @@
-<h1 style="text-align:center;color:#1e88b4;font-size:40px">🎣 EZFishing</h1><p style="text-align:center;font-size:17px;color:#e8b04a">\_Cast and reel in with a double right-click. Fishing, the way it should feel.\_</p><h2 style="text-align:center;color:#0f4c6e;background-color:#e8b04a;border-radius:6px">⚔️ Now on WoW Forever</h2><h3 style="text-align:center;color:#e8b04a">🎣 Back to fishing in WoW Forever? EZFishing is ready.</h3><p style="text-align:center;font-size:16px">EZFishing now runs on WoW Forever as well as on Retail, and it brings extras made for it.</p><p style="text-align:center;font-size:16px">🪝 No fishing pole equipped? Your double right-click equips the best pole from your bags, the next one casts.</p><p style="text-align:center;font-size:16px">⚔️ Your weapons come back on their own after 5 to 30 seconds without fishing.</p><p style="text-align:center;font-size:16px">🧭 A setup assistant walks you through the key options on first start.</p><p style="text-align:center;font-size:16px">🗺️ The zone map shows from which skill you can fish there, when no fish gets away anymore and which fish bite.</p><p style="text-align:center;font-size:16px">📍 Fishing trainers, the Expert book and Nat Pagle's Artisan quest are marked on the map, filtered by faction.</p><p style="text-align:center;font-size:16px">🪱 No lure on your pole? The best one from your bags is applied before you cast.</p><p style="text-align:center;font-size:15px;color:#1e88b4">🌍 English · Deutsch · Français · Español · Italiano · Português · Русский · 한국어 · 简体中文 · 繁體中文</p><p style="text-align:center;font-size:18px">🌊 🐟 🌊 🎣 🌊 🐠 🌊 🎣 🌊 🐟 🌊</p><h2 style="color:#fff;background-color:#0f4c6e;border-radius:6px">🎣 English</h2><h3 style="color:#1e88b4">🎣 Double right-click. Cast. Reel. Repeat.</h3>
+<h1 style="text-align:center;color:#1e88b4;font-size:40px">🎣 EZFishing</h1><p style="text-align:center;font-size:17px;color:#e8b04a">\_Cast and reel in with a double right-click. Fishing, the way it should feel.\_</p><h2 style="text-align:center;color:#0f4c6e;background-color:#e8b04a;border-radius:6px">⚔️ Now on WoW Forever</h2><h3 style="text-align:center;color:#e8b04a">🎣 Back to fishing in WoW Forever? EZFishing is ready.</h3><p style="text-align:center;font-size:16px">EZFishing now runs on WoW Forever as well as on Retail, and it brings extras made for it.</p><p style="text-align:center;font-size:16px">🪝 No fishing pole equipped? Your double right-click equips the best pole from your bags, the next one casts.</p><p style="text-align:center;font-size:16px">⚔️ Your weapons come back on their own after 5 to 30 seconds without fishing.</p><p style="text-align:center;font-size:16px">🧭 A setup assistant walks you through the key options on first start.</p><p style="text-align:center;font-size:16px">🗺️ The zone map shows from which skill you can fish there, when no fish gets away anymore and which fish bite.</p><p style="text-align:center;font-size:16px">📍 Fishing trainers, the Expert book and Nat Pagle's Artisan quest are marked on the map, filtered by faction.</p><p style="text-align:center;font-size:16px">🪱 No lure on your pole? The best one from your bags is applied before you cast.</p><p style="text-align:center;font-size:16px">🐠 Hover over a fish to see where it bites and how often you caught it.</p><p style="text-align:center;font-size:15px;color:#1e88b4">🌍 English · Deutsch · Français · Español · Italiano · Português · Русский · 한국어 · 简体中文 · 繁體中文</p><p style="text-align:center;font-size:18px">🌊 🐟 🌊 🎣 🌊 🐠 🌊 🎣 🌊 🐟 🌊</p><h2 style="color:#fff;background-color:#0f4c6e;border-radius:6px">🎣 English</h2><h3 style="color:#1e88b4">🎣 Double right-click. Cast. Reel. Repeat.</h3>
 
 EZFishing makes fishing in World of Warcraft as simple as it should be. Double right-click in the game world and your fishing rod is cast. Double right-click again while you are fishing and the bobber is reeled in. No action bar button, no macro, no keybind juggling.
 
@@ -17,6 +17,8 @@ EZFishing runs on WoW Forever as well as on Retail, and every fishing rank is re
 📍 Fishing trainers on the map: the zone map marks every fishing trainer of your faction, plus neutral ones and the trainers in the new WoW Forever zones. Hover a marker to see which skill range it teaches (Apprentice 1–75, Journeyman 75–150). The Expert Fishing book in Booty Bay (Stranglethorn Vale) and Nat Pagle's Artisan quest in Dustwallow Marsh are marked as well, and the map box tells you where to learn your next rank.
 
 🪱 Automatic lures: if no lure is active on your pole, the double right-click or your key first applies the best lure from your bags that your skill allows. The next trigger casts.
+
+🐠 Fish tooltips: hover over a fish to see in which zones it bites, colored by your skill, how often your character caught it and where it caught the most. The zone map's fish list shows your catch count too.
 
 <h3 style="color:#1e88b4">🐟 Stays out of your way</h3>
 
@@ -76,6 +78,8 @@ EZFishing läuft auf WoW Forever genauso wie auf Retail und erkennt jeden Angel-
 
 🪱 Köder automatisch: Ist an der Angel kein Köder aktiv, bringt der Doppel-Rechtsklick bzw. deine Taste zuerst den besten Köder aus deinen Taschen an, den deine Fertigkeit erlaubt. Die nächste Auslösung wirft aus.
 
+🐠 Fisch-Tooltips: Fährst du über einen Fisch, siehst du, in welchen Gebieten er beißt, eingefärbt nach deiner Fertigkeit, wie oft dein Charakter ihn gefangen hat und wo am häufigsten. Auch die Fischliste auf der Gebietskarte zeigt deine Fänge.
+
 <h3 style="color:#1e88b4">🐟 Hält sich zurück, wenn du es nicht brauchst</h3>
 
 Es löst nicht aus, wenn du auf NPCs, Spieler, Truhen, Kräuter, Briefkästen oder Questobjekte rechtsklickst, und Fischschwärme bleiben ganz normal anklickbar. Im Kampf, in Bewegung, beim Fliegen, in einem Fahrzeug oder in einer Druidengestalt passiert nichts. Wirfst du dort aus, wo es kein Angelwasser gibt, wird der Doppelklick ein paar Sekunden gesperrt, damit du nicht mit Fehlermeldungen zugespammt wirst.
@@ -133,6 +137,8 @@ EZFishing fonctionne sur WoW Forever comme sur Retail et reconnaît automatiquem
 📍 Maîtres de pêche sur la carte : la carte de zone indique chaque maître de pêche de votre faction, les maîtres neutres et ceux des nouvelles zones de WoW Forever. Survolez un repère pour voir la tranche de compétence enseignée (Apprenti 1–75, Compagnon 75–150). Le livre de pêche Expert à Baie-du-Butin (Strangleronce) et la quête Artisan de Nat Pagle au marécage d'Âprefange sont aussi indiqués, et l'encadré de la carte vous dit où apprendre votre prochain rang.
 
 🪱 Appâts automatiques : si aucun appât n'est actif sur votre canne, le double clic droit ou votre touche applique d'abord le meilleur appât de vos sacs autorisé par votre compétence. Le déclenchement suivant lance la ligne.
+
+🐠 Infobulles des poissons : survolez un poisson pour voir dans quelles zones il mord, en couleur selon votre compétence, combien de fois votre personnage l'a pêché et où le plus souvent. La liste des poissons sur la carte affiche aussi vos prises.
 
 <h3 style="color:#1e88b4">🐟 Discret quand il le faut</h3>
 
@@ -192,6 +198,8 @@ EZFishing funciona en WoW Forever igual que en Retail y reconoce automáticament
 
 🪱 Cebos automáticos: si tu caña no tiene cebo activo, el doble clic derecho o tu tecla aplica primero el mejor cebo de tus bolsas que permita tu habilidad. La siguiente activación lanza.
 
+🐠 Descripciones de peces: pasa el ratón sobre un pez para ver en qué zonas pica, con color según tu habilidad, cuántas veces lo ha pescado tu personaje y dónde más. La lista de peces del mapa también muestra tus capturas.
+
 <h3 style="color:#1e88b4">🐟 No molesta</h3>
 
 No se activa cuando haces clic derecho sobre PNJ, jugadores, cofres, hierbas, buzones u objetos de misión, y los bancos de peces siguen siendo clicables como siempre. No hace nada en combate, en movimiento, volando, en un vehículo o con forma de druida. Si lanzas donde no hay agua para pescar, el doble clic se bloquea unos segundos para que no te llenes de mensajes de error.
@@ -249,6 +257,8 @@ EZFishing funziona su WoW Forever come su Retail e riconosce automaticamente ogn
 📍 Istruttori di pesca sulla mappa: la mappa della zona segna ogni istruttore di pesca della tua fazione, più quelli neutrali e quelli delle nuove zone di WoW Forever. Passa il mouse su un segnaposto per vedere quale livello di abilità insegna (Apprendista 1–75, Garzone 75–150). Anche il libro di pesca Esperto alla Baia del Bottino (Rovotorto) e la missione Artigiano di Nat Pagle nelle Paludi di Fondocupo sono segnati, e il riquadro della mappa ti dice dove imparare il grado successivo.
 
 🪱 Esche automatiche: se sulla canna non c'è un'esca attiva, il doppio clic destro o il tuo tasto applica prima la migliore esca delle borse consentita dalla tua abilità. L'attivazione successiva lancia.
+
+🐠 Tooltip dei pesci: passa il mouse su un pesce per vedere in quali zone abbocca, colorate in base alla tua abilità, quante volte il tuo personaggio l'ha pescato e dove più spesso. Anche l'elenco dei pesci sulla mappa mostra le tue catture.
 
 <h3 style="color:#1e88b4">🐟 Non ti intralcia</h3>
 
@@ -308,6 +318,8 @@ O EZFishing funciona no WoW Forever assim como no Retail e reconhece automaticam
 
 🪱 Iscas automáticas: se não houver isca ativa na vara, o clique duplo direito ou sua tecla aplica primeiro a melhor isca das bolsas que sua perícia permite. O próximo acionamento lança.
 
+🐠 Dicas dos peixes: passe o mouse sobre um peixe para ver em quais zonas ele morde, com cor conforme sua perícia, quantas vezes seu personagem o pescou e onde mais. A lista de peixes no mapa também mostra suas capturas.
+
 <h3 style="color:#1e88b4">🐟 Não atrapalha</h3>
 
 Ele não é acionado quando você clica com o botão direito em NPCs, jogadores, baús, ervas, caixas de correio ou objetos de missão, e os cardumes continuam clicáveis como sempre. Ele não faz nada em combate, em movimento, voando, em um veículo ou em forma de druida. Se você lançar onde não há água para pescar, o clique duplo fica bloqueado por alguns segundos para que você não seja inundado de mensagens de erro.
@@ -365,6 +377,8 @@ EZFishing работает в WoW Forever так же, как в Retail, и ав
 📍 Наставники рыбной ловли на карте: карта зоны отмечает всех наставников рыбной ловли вашей фракции, а также нейтральных и наставников в новых зонах WoW Forever. Наведите курсор на метку, чтобы увидеть, какой диапазон навыка там обучают (ученик 1–75, подмастерье 75–150). Книга для умельца в Пиратской Бухте (Тернистая долина) и задание Ната Пэйгла на искусника в Пылевых топях тоже отмечены, а окно на карте подскажет, где изучить следующий ранг.
 
 🪱 Приманки автоматически: если на удочке нет активной приманки, двойной щелчок ПКМ или ваша клавиша сначала применяет лучшую приманку из сумок, доступную при вашем навыке. Следующее нажатие забрасывает.
+
+🐠 Подсказки к рыбе: наведите курсор на рыбу, чтобы увидеть, в каких зонах она клюёт (цвет по вашему навыку), сколько раз ваш персонаж её поймал и где чаще всего. Список рыбы на карте тоже показывает ваш улов.
 
 <h3 style="color:#1e88b4">🐟 Не мешает</h3>
 
@@ -424,6 +438,8 @@ EZFishing은 리테일과 마찬가지로 WoW Forever에서도 작동하며, 모
 
 🪱 미끼 자동 사용: 낚싯대에 활성화된 미끼가 없으면 오른쪽 더블 클릭 또는 지정한 키가 먼저 숙련도로 사용할 수 있는 가방 속 가장 좋은 미끼를 사용합니다. 다시 실행하면 낚싯대를 던집니다.
 
+🐠 물고기 툴팁: 물고기에 마우스를 올리면 입질하는 지역(내 기술에 따라 색상 표시), 내 캐릭터가 낚은 횟수, 가장 많이 낚은 지역이 표시됩니다. 지역 지도의 물고기 목록에도 낚은 횟수가 나옵니다.
+
 <h3 style="color:#1e88b4">🐟 방해하지 않습니다</h3>
 
 NPC, 플레이어, 보물 상자, 약초, 우편함, 퀘스트 오브젝트를 오른쪽 클릭할 때는 작동하지 않으며, 물고기 떼는 평소처럼 클릭할 수 있습니다. 전투 중, 이동 중, 비행 중, 차량 탑승 중, 드루이드 변신 상태에서는 아무 일도 일어나지 않습니다. 낚시할 수 없는 곳에 던지면 오류 메시지가 쏟아지지 않도록 더블 클릭이 몇 초 동안 잠깁니다.
@@ -482,6 +498,8 @@ EZFishing 在 WoW Forever 和正式服上都能运行，并会自动识别所有
 
 🪱 自动使用鱼饵：鱼竿上没有生效的鱼饵时，右键双击或你设置的按键会先使用背包中你的技能可用的最好鱼饵。再次触发才会抛竿。
 
+🐠 鱼类鼠标提示：将鼠标移到鱼上即可看到它在哪些地区上钩（按你的技能着色）、你的角色钓到过多少次以及在哪里钓到最多。地区地图上的鱼类列表也会显示你的渔获数量。
+
 <h3 style="color:#1e88b4">🐟 不打扰你</h3>
 
 右键点击 NPC、玩家、宝箱、草药、邮箱或任务物体时不会触发，鱼群也和平时一样可以正常点击。战斗中、移动中、飞行中、载具中以及德鲁伊变形状态下，插件不会有任何动作。如果在没有可钓水域的地方抛竿，右键双击会被锁定几秒钟，避免被错误提示刷屏。
@@ -539,6 +557,8 @@ EZFishing 在 WoW Forever 和正式服上都能運作，並會自動辨識所有
 📍 地圖上的釣魚訓練師：區域地圖會標記你所屬陣營的每位釣魚訓練師，以及中立訓練師和 WoW Forever 新區域中的訓練師。滑鼠移到標記上即可查看所教授的技能範圍（初級 1–75，中級 75–150）。藏寶海灣（荊棘谷）的高級釣魚書籍和塵泥沼澤中納特·帕格的專家級任務也會被標記，地圖上的資訊框還會告訴你下一等級在哪裡學習。
 
 🪱 自動使用魚餌：魚竿上沒有生效的魚餌時，右鍵雙擊或你設定的按鍵會先使用背包中你的技能可用的最好魚餌。再次觸發才會拋竿。
+
+🐠 魚類滑鼠提示：將滑鼠移到魚上即可看到它在哪些地區上鉤（依你的技能著色）、你的角色釣到過幾次以及在哪裡釣到最多。地區地圖上的魚類列表也會顯示你的漁獲數量。
 
 <h3 style="color:#1e88b4">🐟 不打擾你</h3>
 
