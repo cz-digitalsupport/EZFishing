@@ -27,4 +27,5 @@ Onboarding.lua
 Minimap.lua
 MapInfo.lua
 FishTooltip.lua
+VersionCheck.lua
 TrainerPins.lua

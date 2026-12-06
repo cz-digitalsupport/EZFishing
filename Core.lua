@@ -1093,6 +1093,12 @@ SlashCmdList.EZFISHING = function(msg)
         end
     elseif cmd == "setup" then
         ns.ShowOnboarding()
+    elseif cmd == "version" then
+        Print(L.VERSION_INFO:format(ns.GetAddonVersion()))
+        -- Im Debug-Modus das Update-Fenster zur Vorschau öffnen
+        if EZFishingDB.debug then
+            ns.ShowUpdatePopup("9.9.9")
+        end
     elseif cmd == "debug" then
         ns.SetOption("debug", not EZFishingDB.debug)
         Print(EZFishingDB.debug and L.DEBUG_ON or L.DEBUG_OFF)

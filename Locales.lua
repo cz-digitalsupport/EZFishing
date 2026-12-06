@@ -19,7 +19,7 @@ translations.enUS = {
     REEL_OFF = "Reel in with double right-click: off",
     DEBUG_ON = "Debug: on",
     DEBUG_OFF = "Debug: off",
-    HELP = "Commands: /ezf (options) | /ezf toggle | /ezf reel | /ezf lock <seconds> | /ezf setup | /ezf debug",
+    HELP = "Commands: /ezf (options) | /ezf toggle | /ezf reel | /ezf lock <seconds> | /ezf setup | /ezf version | /ezf debug",
     TOOLTIP_STATUS = "Status:",
     TOOLTIP_LEFT = "Left-click:",
     TOOLTIP_LEFT_ACTION = "Enable/Disable",
@@ -98,7 +98,7 @@ translations.deDE = {
     REEL_OFF = "Einholen per Doppel-Rechtsklick: aus",
     DEBUG_ON = "Debug: an",
     DEBUG_OFF = "Debug: aus",
-    HELP = "Befehle: /ezf (Optionen) | /ezf toggle | /ezf reel | /ezf lock <Sekunden> | /ezf setup | /ezf debug",
+    HELP = "Befehle: /ezf (Optionen) | /ezf toggle | /ezf reel | /ezf lock <Sekunden> | /ezf setup | /ezf version | /ezf debug",
     TOOLTIP_STATUS = "Status:",
     TOOLTIP_LEFT = "Linksklick:",
     TOOLTIP_LEFT_ACTION = "Aktivieren/Deaktivieren",
@@ -178,7 +178,7 @@ translations.frFR = {
     REEL_OFF = "Ramener le bouchon par double clic droit : désactivé",
     DEBUG_ON = "Débogage : activé",
     DEBUG_OFF = "Débogage : désactivé",
-    HELP = "Commandes : /ezf (options) | /ezf toggle | /ezf reel | /ezf lock <secondes> | /ezf setup | /ezf debug",
+    HELP = "Commandes : /ezf (options) | /ezf toggle | /ezf reel | /ezf lock <secondes> | /ezf setup | /ezf version | /ezf debug",
     TOOLTIP_STATUS = "Statut :",
     TOOLTIP_LEFT = "Clic gauche :",
     TOOLTIP_LEFT_ACTION = "Activer/Désactiver",
@@ -257,7 +257,7 @@ translations.esES = {
     REEL_OFF = "Recoger el corcho con doble clic derecho: desactivado",
     DEBUG_ON = "Depuración: activada",
     DEBUG_OFF = "Depuración: desactivada",
-    HELP = "Comandos: /ezf (opciones) | /ezf toggle | /ezf reel | /ezf lock <segundos> | /ezf setup | /ezf debug",
+    HELP = "Comandos: /ezf (opciones) | /ezf toggle | /ezf reel | /ezf lock <segundos> | /ezf setup | /ezf version | /ezf debug",
     TOOLTIP_STATUS = "Estado:",
     TOOLTIP_LEFT = "Clic izquierdo:",
     TOOLTIP_LEFT_ACTION = "Activar/Desactivar",
@@ -337,7 +337,7 @@ translations.itIT = {
     REEL_OFF = "Recupero del galleggiante con doppio clic destro: disattivo",
     DEBUG_ON = "Debug: attivo",
     DEBUG_OFF = "Debug: disattivo",
-    HELP = "Comandi: /ezf (opzioni) | /ezf toggle | /ezf reel | /ezf lock <secondi> | /ezf setup | /ezf debug",
+    HELP = "Comandi: /ezf (opzioni) | /ezf toggle | /ezf reel | /ezf lock <secondi> | /ezf setup | /ezf version | /ezf debug",
     TOOLTIP_STATUS = "Stato:",
     TOOLTIP_LEFT = "Clic sinistro:",
     TOOLTIP_LEFT_ACTION = "Attiva/Disattiva",
@@ -416,7 +416,7 @@ translations.ptBR = {
     REEL_OFF = "Recolher a boia com clique duplo direito: desativado",
     DEBUG_ON = "Depuração: ativada",
     DEBUG_OFF = "Depuração: desativada",
-    HELP = "Comandos: /ezf (opções) | /ezf toggle | /ezf reel | /ezf lock <segundos> | /ezf setup | /ezf debug",
+    HELP = "Comandos: /ezf (opções) | /ezf toggle | /ezf reel | /ezf lock <segundos> | /ezf setup | /ezf version | /ezf debug",
     TOOLTIP_STATUS = "Status:",
     TOOLTIP_LEFT = "Clique esquerdo:",
     TOOLTIP_LEFT_ACTION = "Ativar/Desativar",
@@ -495,7 +495,7 @@ translations.ruRU = {
     REEL_OFF = "Подсекать поплавок двойным щелчком ПКМ: выкл.",
     DEBUG_ON = "Отладка: вкл.",
     DEBUG_OFF = "Отладка: выкл.",
-    HELP = "Команды: /ezf (настройки) | /ezf toggle | /ezf reel | /ezf lock <секунды> | /ezf setup | /ezf debug",
+    HELP = "Команды: /ezf (настройки) | /ezf toggle | /ezf reel | /ezf lock <секунды> | /ezf setup | /ezf version | /ezf debug",
     TOOLTIP_STATUS = "Статус:",
     TOOLTIP_LEFT = "Левый щелчок:",
     TOOLTIP_LEFT_ACTION = "Включить/Выключить",
@@ -575,7 +575,7 @@ translations.koKR = {
     REEL_OFF = "오른쪽 더블 클릭으로 찌 건지기: 꺼짐",
     DEBUG_ON = "디버그: 켜짐",
     DEBUG_OFF = "디버그: 꺼짐",
-    HELP = "명령어: /ezf (설정) | /ezf toggle | /ezf reel | /ezf lock <초> | /ezf setup | /ezf debug",
+    HELP = "명령어: /ezf (설정) | /ezf toggle | /ezf reel | /ezf lock <초> | /ezf setup | /ezf version | /ezf debug",
     TOOLTIP_STATUS = "상태:",
     TOOLTIP_LEFT = "왼쪽 클릭:",
     TOOLTIP_LEFT_ACTION = "활성화/비활성화",
@@ -654,7 +654,7 @@ translations.zhCN = {
     REEL_OFF = "右键双击收回鱼漂：关闭",
     DEBUG_ON = "调试：开启",
     DEBUG_OFF = "调试：关闭",
-    HELP = "命令：/ezf（选项） | /ezf toggle | /ezf reel | /ezf lock <秒> | /ezf setup | /ezf debug",
+    HELP = "命令：/ezf（选项） | /ezf toggle | /ezf reel | /ezf lock <秒> | /ezf setup | /ezf version | /ezf debug",
     TOOLTIP_STATUS = "状态：",
     TOOLTIP_LEFT = "左键点击：",
     TOOLTIP_LEFT_ACTION = "启用/禁用",
@@ -733,7 +733,7 @@ translations.zhTW = {
     REEL_OFF = "右鍵雙擊收回浮標：關閉",
     DEBUG_ON = "除錯：開啟",
     DEBUG_OFF = "除錯：關閉",
-    HELP = "指令：/ezf（選項） | /ezf toggle | /ezf reel | /ezf lock <秒> | /ezf setup | /ezf debug",
+    HELP = "指令：/ezf（選項） | /ezf toggle | /ezf reel | /ezf lock <秒> | /ezf setup | /ezf version | /ezf debug",
     TOOLTIP_STATUS = "狀態：",
     TOOLTIP_LEFT = "左鍵點擊：",
     TOOLTIP_LEFT_ACTION = "啟用/停用",
@@ -2121,6 +2121,109 @@ AddStrings("zhTW", {
     TT_BEST_ZONE = "釣到最多：%s（%d 次）",
     TT_NOT_CAUGHT = "尚未釣到",
     MAP_FISH_CAUGHT = "已釣到 %d 次",
+})
+
+---------------------------------------------------------------------------
+-- Hinweis auf neue Versionen
+---------------------------------------------------------------------------
+AddStrings("enUS", {
+    UPDATE_TITLE = "Update available",
+    UPDATE_TEXT = "A new version of EZFishing is available: |cff40ff40%s|r\nYou are using %s. You can download it on CurseForge:",
+    UPDATE_COPY = "Select link",
+    UPDATE_CLOSE = "Close",
+    UPDATE_COPY_HINT = "Link selected – now press Ctrl+C to copy it.",
+    UPDATE_COPIED = "Link copied – paste it into your browser.",
+    VERSION_INFO = "Installed version: %s",
+})
+
+AddStrings("deDE", {
+    UPDATE_TITLE = "Update verfügbar",
+    UPDATE_TEXT = "Eine neue Version von EZFishing ist verfügbar: |cff40ff40%s|r\nDu nutzt %s. Herunterladen kannst du sie auf CurseForge:",
+    UPDATE_COPY = "Link markieren",
+    UPDATE_CLOSE = "Schließen",
+    UPDATE_COPY_HINT = "Link markiert – drücke jetzt Strg+C, um ihn zu kopieren.",
+    UPDATE_COPIED = "Link kopiert – füge ihn in deinen Browser ein.",
+    VERSION_INFO = "Installierte Version: %s",
+})
+
+AddStrings("frFR", {
+    UPDATE_TITLE = "Mise à jour disponible",
+    UPDATE_TEXT = "Une nouvelle version d'EZFishing est disponible : |cff40ff40%s|r\nVous utilisez la %s. Téléchargez-la sur CurseForge :",
+    UPDATE_COPY = "Sélectionner le lien",
+    UPDATE_CLOSE = "Fermer",
+    UPDATE_COPY_HINT = "Lien sélectionné – appuyez sur Ctrl+C pour le copier.",
+    UPDATE_COPIED = "Lien copié – collez-le dans votre navigateur.",
+    VERSION_INFO = "Version installée : %s",
+})
+
+AddStrings("esES", {
+    UPDATE_TITLE = "Actualización disponible",
+    UPDATE_TEXT = "Hay una nueva versión de EZFishing: |cff40ff40%s|r\nUsas la %s. Puedes descargarla en CurseForge:",
+    UPDATE_COPY = "Seleccionar enlace",
+    UPDATE_CLOSE = "Cerrar",
+    UPDATE_COPY_HINT = "Enlace seleccionado: pulsa Ctrl+C para copiarlo.",
+    UPDATE_COPIED = "Enlace copiado: pégalo en tu navegador.",
+    VERSION_INFO = "Versión instalada: %s",
+})
+
+AddStrings("itIT", {
+    UPDATE_TITLE = "Aggiornamento disponibile",
+    UPDATE_TEXT = "È disponibile una nuova versione di EZFishing: |cff40ff40%s|r\nStai usando la %s. Puoi scaricarla su CurseForge:",
+    UPDATE_COPY = "Seleziona link",
+    UPDATE_CLOSE = "Chiudi",
+    UPDATE_COPY_HINT = "Link selezionato – premi Ctrl+C per copiarlo.",
+    UPDATE_COPIED = "Link copiato – incollalo nel browser.",
+    VERSION_INFO = "Versione installata: %s",
+})
+
+AddStrings("ptBR", {
+    UPDATE_TITLE = "Atualização disponível",
+    UPDATE_TEXT = "Uma nova versão do EZFishing está disponível: |cff40ff40%s|r\nVocê usa a %s. Baixe-a no CurseForge:",
+    UPDATE_COPY = "Selecionar link",
+    UPDATE_CLOSE = "Fechar",
+    UPDATE_COPY_HINT = "Link selecionado – pressione Ctrl+C para copiá-lo.",
+    UPDATE_COPIED = "Link copiado – cole-o no navegador.",
+    VERSION_INFO = "Versão instalada: %s",
+})
+
+AddStrings("ruRU", {
+    UPDATE_TITLE = "Доступно обновление",
+    UPDATE_TEXT = "Доступна новая версия EZFishing: |cff40ff40%s|r\nУ вас версия %s. Скачать её можно на CurseForge:",
+    UPDATE_COPY = "Выделить ссылку",
+    UPDATE_CLOSE = "Закрыть",
+    UPDATE_COPY_HINT = "Ссылка выделена – нажмите Ctrl+C, чтобы скопировать её.",
+    UPDATE_COPIED = "Ссылка скопирована – вставьте её в браузер.",
+    VERSION_INFO = "Установленная версия: %s",
+})
+
+AddStrings("koKR", {
+    UPDATE_TITLE = "업데이트 가능",
+    UPDATE_TEXT = "EZFishing 새 버전이 있습니다: |cff40ff40%s|r\n현재 버전은 %s입니다. CurseForge에서 내려받을 수 있습니다:",
+    UPDATE_COPY = "링크 선택",
+    UPDATE_CLOSE = "닫기",
+    UPDATE_COPY_HINT = "링크가 선택되었습니다. Ctrl+C를 눌러 복사하세요.",
+    UPDATE_COPIED = "링크가 복사되었습니다. 브라우저에 붙여넣으세요.",
+    VERSION_INFO = "설치된 버전: %s",
+})
+
+AddStrings("zhCN", {
+    UPDATE_TITLE = "有可用更新",
+    UPDATE_TEXT = "EZFishing 有新版本：|cff40ff40%s|r\n你正在使用 %s。可在 CurseForge 下载：",
+    UPDATE_COPY = "选中链接",
+    UPDATE_CLOSE = "关闭",
+    UPDATE_COPY_HINT = "链接已选中，请按 Ctrl+C 复制。",
+    UPDATE_COPIED = "链接已复制，请粘贴到浏览器中。",
+    VERSION_INFO = "已安装版本：%s",
+})
+
+AddStrings("zhTW", {
+    UPDATE_TITLE = "有可用更新",
+    UPDATE_TEXT = "EZFishing 有新版本：|cff40ff40%s|r\n你正在使用 %s。可在 CurseForge 下載：",
+    UPDATE_COPY = "選取連結",
+    UPDATE_CLOSE = "關閉",
+    UPDATE_COPY_HINT = "連結已選取，請按 Ctrl+C 複製。",
+    UPDATE_COPIED = "連結已複製，請貼到瀏覽器中。",
+    VERSION_INFO = "已安裝版本：%s",
 })
 
 -- Englisch als Basis, danach die Sprache des Clients darüberlegen
