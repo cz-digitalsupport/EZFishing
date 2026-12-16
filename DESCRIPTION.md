@@ -20,6 +20,8 @@ EZFishing runs on WoW Forever as well as on Retail, and every fishing rank is re
 
 🐠 Fish tooltips: hover over a fish to see in which zones it bites, colored by your skill, how often your character caught it and where it caught the most. The zone map's fish list shows your catch count too.
 
+📊 Summary after fishing: put your pole away or take a break, and a short chat message shows your catches, fishing time, catches per hour and every fish your character caught for the first time. In the zone map's fish list, a check mark shows what you have already caught.
+
 <h3 style="color:#1e88b4">🐟 Stays out of your way</h3>
 
 It does not trigger when you right-click NPCs, players, chests, herbs, mailboxes or quest objects, and fishing pools remain clickable as usual. It does nothing in combat, while moving or flying, in a vehicle or in a druid form. Cast where there is no fishable water and the double click locks for a few seconds, so you are not flooded with error messages.
@@ -79,6 +81,8 @@ EZFishing läuft auf WoW Forever genauso wie auf Retail und erkennt jeden Angel-
 🪱 Köder automatisch: Ist an der Angel kein Köder aktiv, bringt der Doppel-Rechtsklick bzw. deine Taste zuerst den besten Köder aus deinen Taschen an, den deine Fertigkeit erlaubt. Die nächste Auslösung wirft aus.
 
 🐠 Fisch-Tooltips: Fährst du über einen Fisch, siehst du, in welchen Gebieten er beißt, eingefärbt nach deiner Fertigkeit, wie oft dein Charakter ihn gefangen hat und wo am häufigsten. Auch die Fischliste auf der Gebietskarte zeigt deine Fänge.
+
+📊 Zusammenfassung nach dem Angeln: Legst du die Angel ab oder machst Pause, zeigt eine kurze Chat-Nachricht deine Fänge, die Angelzeit, die Fänge pro Stunde und alles, was dein Charakter zum ersten Mal gefangen hat. In der Fischliste der Gebietskarte markiert ein Haken, was du schon gefangen hast.
 
 <h3 style="color:#1e88b4">🐟 Hält sich zurück, wenn du es nicht brauchst</h3>
 
@@ -140,6 +144,8 @@ EZFishing fonctionne sur WoW Forever comme sur Retail et reconnaît automatiquem
 
 🐠 Infobulles des poissons : survolez un poisson pour voir dans quelles zones il mord, en couleur selon votre compétence, combien de fois votre personnage l'a pêché et où le plus souvent. La liste des poissons sur la carte affiche aussi vos prises.
 
+📊 Résumé après la pêche : rangez votre canne ou faites une pause, et un court message dans le chat indique vos prises, le temps de pêche, les prises par heure et tout ce que votre personnage a pêché pour la première fois. Dans la liste des poissons de la carte, une coche indique ce que vous avez déjà pêché.
+
 <h3 style="color:#1e88b4">🐟 Discret quand il le faut</h3>
 
 Il ne se déclenche pas quand vous cliquez droit sur des PNJ, des joueurs, des coffres, des plantes, des boîtes aux lettres ou des objets de quête, et les bancs de poissons restent cliquables comme d'habitude. Il ne fait rien en combat, en mouvement, en vol, dans un véhicule ou sous une forme de druide. Si vous lancez là où il n'y a pas d'eau pêchable, le double clic est bloqué quelques secondes pour éviter une avalanche de messages d'erreur.
@@ -199,6 +205,8 @@ EZFishing funciona en WoW Forever igual que en Retail y reconoce automáticament
 🪱 Cebos automáticos: si tu caña no tiene cebo activo, el doble clic derecho o tu tecla aplica primero el mejor cebo de tus bolsas que permita tu habilidad. La siguiente activación lanza.
 
 🐠 Descripciones de peces: pasa el ratón sobre un pez para ver en qué zonas pica, con color según tu habilidad, cuántas veces lo ha pescado tu personaje y dónde más. La lista de peces del mapa también muestra tus capturas.
+
+📊 Resumen después de pescar: guarda la caña o haz una pausa y un breve mensaje en el chat muestra tus capturas, el tiempo de pesca, las capturas por hora y todo lo que tu personaje ha pescado por primera vez. En la lista de peces del mapa, una marca indica lo que ya has pescado.
 
 <h3 style="color:#1e88b4">🐟 No molesta</h3>
 
@@ -260,6 +268,8 @@ EZFishing funziona su WoW Forever come su Retail e riconosce automaticamente ogn
 
 🐠 Tooltip dei pesci: passa il mouse su un pesce per vedere in quali zone abbocca, colorate in base alla tua abilità, quante volte il tuo personaggio l'ha pescato e dove più spesso. Anche l'elenco dei pesci sulla mappa mostra le tue catture.
 
+📊 Riepilogo dopo la pesca: riponi la canna o fai una pausa e un breve messaggio in chat mostra le catture, il tempo di pesca, le catture all'ora e tutto ciò che il tuo personaggio ha pescato per la prima volta. Nell'elenco dei pesci sulla mappa, una spunta indica ciò che hai già pescato.
+
 <h3 style="color:#1e88b4">🐟 Non ti intralcia</h3>
 
 Non scatta quando fai clic destro su PNG, giocatori, forzieri, erbe, cassette postali o oggetti di missione, e i banchi di pesci restano cliccabili come sempre. Non fa nulla in combattimento, in movimento, in volo, in un veicolo o in forma di druido. Se lanci dove non c'è acqua pescabile, il doppio clic viene bloccato per qualche secondo, così non vieni sommerso dai messaggi di errore.
@@ -319,6 +329,8 @@ O EZFishing funciona no WoW Forever assim como no Retail e reconhece automaticam
 🪱 Iscas automáticas: se não houver isca ativa na vara, o clique duplo direito ou sua tecla aplica primeiro a melhor isca das bolsas que sua perícia permite. O próximo acionamento lança.
 
 🐠 Dicas dos peixes: passe o mouse sobre um peixe para ver em quais zonas ele morde, com cor conforme sua perícia, quantas vezes seu personagem o pescou e onde mais. A lista de peixes no mapa também mostra suas capturas.
+
+📊 Resumo após a pesca: guarde a vara ou faça uma pausa e uma breve mensagem no chat mostra suas capturas, o tempo de pesca, as capturas por hora e tudo o que seu personagem pescou pela primeira vez. Na lista de peixes do mapa, uma marca indica o que você já pescou.
 
 <h3 style="color:#1e88b4">🐟 Não atrapalha</h3>
 
@@ -380,6 +392,8 @@ EZFishing работает в WoW Forever так же, как в Retail, и ав
 
 🐠 Подсказки к рыбе: наведите курсор на рыбу, чтобы увидеть, в каких зонах она клюёт (цвет по вашему навыку), сколько раз ваш персонаж её поймал и где чаще всего. Список рыбы на карте тоже показывает ваш улов.
 
+📊 Итоги после рыбалки: уберите удочку или сделайте перерыв, и короткое сообщение в чате покажет улов, время рыбалки, улов в час и всё, что ваш персонаж поймал впервые. В списке рыбы на карте галочка отмечает то, что вы уже поймали.
+
 <h3 style="color:#1e88b4">🐟 Не мешает</h3>
 
 Аддон не срабатывает, когда вы щёлкаете правой кнопкой по NPC, игрокам, сундукам, травам, почтовым ящикам и объектам заданий, а рыбные косяки остаются доступными для клика, как обычно. В бою, в движении, в полёте, в транспорте и в облике друида он ничего не делает. Если забросить удочку туда, где нет воды для рыбалки, двойной щелчок блокируется на несколько секунд, чтобы вас не заваливало сообщениями об ошибках.
@@ -439,6 +453,8 @@ EZFishing은 리테일과 마찬가지로 WoW Forever에서도 작동하며, 모
 🪱 미끼 자동 사용: 낚싯대에 활성화된 미끼가 없으면 오른쪽 더블 클릭 또는 지정한 키가 먼저 숙련도로 사용할 수 있는 가방 속 가장 좋은 미끼를 사용합니다. 다시 실행하면 낚싯대를 던집니다.
 
 🐠 물고기 툴팁: 물고기에 마우스를 올리면 입질하는 지역(내 기술에 따라 색상 표시), 내 캐릭터가 낚은 횟수, 가장 많이 낚은 지역이 표시됩니다. 지역 지도의 물고기 목록에도 낚은 횟수가 나옵니다.
+
+📊 낚시 후 요약: 낚싯대를 해제하거나 잠시 쉬면 낚은 수, 낚시 시간, 시간당 낚은 수, 내 캐릭터가 처음 낚은 것이 짧은 대화창 메시지로 표시됩니다. 지역 지도의 물고기 목록에는 이미 낚은 물고기에 체크 표시가 붙습니다.
 
 <h3 style="color:#1e88b4">🐟 방해하지 않습니다</h3>
 
@@ -500,6 +516,8 @@ EZFishing 在 WoW Forever 和正式服上都能运行，并会自动识别所有
 
 🐠 鱼类鼠标提示：将鼠标移到鱼上即可看到它在哪些地区上钩（按你的技能着色）、你的角色钓到过多少次以及在哪里钓到最多。地区地图上的鱼类列表也会显示你的渔获数量。
 
+📊 钓鱼后显示总结：收起鱼竿或稍作休息时，聊天窗口会简短显示渔获数量、钓鱼时间、每小时渔获以及你的角色首次钓到的物品。地区地图的鱼类列表会用勾号标出你已经钓到过的鱼。
+
 <h3 style="color:#1e88b4">🐟 不打扰你</h3>
 
 右键点击 NPC、玩家、宝箱、草药、邮箱或任务物体时不会触发，鱼群也和平时一样可以正常点击。战斗中、移动中、飞行中、载具中以及德鲁伊变形状态下，插件不会有任何动作。如果在没有可钓水域的地方抛竿，右键双击会被锁定几秒钟，避免被错误提示刷屏。
@@ -559,6 +577,8 @@ EZFishing 在 WoW Forever 和正式服上都能運作，並會自動辨識所有
 🪱 自動使用魚餌：魚竿上沒有生效的魚餌時，右鍵雙擊或你設定的按鍵會先使用背包中你的技能可用的最好魚餌。再次觸發才會拋竿。
 
 🐠 魚類滑鼠提示：將滑鼠移到魚上即可看到它在哪些地區上鉤（依你的技能著色）、你的角色釣到過幾次以及在哪裡釣到最多。地區地圖上的魚類列表也會顯示你的漁獲數量。
+
+📊 釣魚後顯示總結：收起魚竿或稍作休息時，聊天視窗會簡短顯示漁獲數量、釣魚時間、每小時漁獲以及你的角色首次釣到的物品。地區地圖的魚類列表會用勾號標出你已經釣到過的魚。
 
 <h3 style="color:#1e88b4">🐟 不打擾你</h3>
 

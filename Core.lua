@@ -51,6 +51,8 @@ ns.defaults = {
     showTrainers = true,
     -- Classic-Clients: Fisch-Tooltips (wo er beißt, wie oft gefangen)
     showFishTooltips = true,
+    -- Nach dem Angeln eine kurze Zusammenfassung im Chat ausgeben
+    showSessionSummary = true,
     -- Fischliste im Karten-Panel aufgeklappt
     mapInfoExpanded = false,
     -- Ecke der Karte, an der die Angel-Box sitzt, und ob sie eingeklappt ist
@@ -429,6 +431,7 @@ local function IsFishingPole(itemID)
     local _, _, _, _, _, classID, subclassID = getInfo(itemID)
     return classID == ITEM_CLASS_WEAPON and subclassID == WEAPON_FISHING_POLE
 end
+ns.IsFishingPole = IsFishingPole
 
 local function GetItemLevel(itemID)
     local getInfo = C_Item and C_Item.GetItemInfo or GetItemInfo
@@ -993,6 +996,7 @@ eventFrame:SetScript("OnEvent", function(self, event, arg1, ...)
         Debug(("Kanal gestartet: %s (ID %s)"):format(tostring(channelName), tostring(spellID)))
         if IsFishingSpell(spellID, channelName) then
             fishingChannelActive = true
+            ns.OnFishingActivity()
             -- Während des Angelns keine Waffen zurücktauschen
             CancelWeaponRestore()
             -- Eigene Taste auf "Einholen" umschalten
@@ -1013,6 +1017,7 @@ eventFrame:SetScript("OnEvent", function(self, event, arg1, ...)
         fishingChannelActive = false
         Debug(("Kanal beendet (ID %s, Angeln: %s)"):format(tostring(stopID), tostring(wasFishing)))
         if wasFishing then
+            ns.OnFishingActivity()
             -- Eigene Taste wieder auf "Auswerfen"
             UpdateKeyBinding(false)
             -- Angelpause beginnt: Waffen nach der eingestellten Zeit zurück

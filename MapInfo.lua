@@ -37,6 +37,8 @@ local COLOR_RED = "|cffff4040"
 local COLOR_YELLOW = "|cffffd100"
 local COLOR_GREEN = "|cff40ff40"
 local COLOR_GRAY = "|cff999999"
+-- Haken vor Fischen, die dieser Charakter schon gefangen hat
+local CAUGHT_CHECK = "|TInterface\\RaidFrame\\ReadyCheck-Ready:12:12|t "
 
 ---------------------------------------------------------------------------
 -- Eigene Angelfertigkeit: Rang und Bonus (Angel, Köder, Ausrüstung)
@@ -121,7 +123,7 @@ local function FishLine(fish, skill)
     -- Eigene Fänge aus dem Fangbuch
     local caught = ns.GetCatchCount and ns.GetCatchCount(fish.id) or 0
     if caught > 0 then
-        text = text .. " " .. COLOR_GRAY .. L.MAP_FISH_CAUGHT:format(caught) .. "|r"
+        text = CAUGHT_CHECK .. text .. " " .. COLOR_GRAY .. L.MAP_FISH_CAUGHT:format(caught) .. "|r"
     end
     return text
 end

@@ -2,9 +2,9 @@ local ADDON_NAME, ns = ...
 local L = ns.L
 
 ---------------------------------------------------------------------------
--- Fangbuch und Fisch-Tooltips (Classic-Clients wie WoW Forever):
--- Jeder Angelfang wird pro Charakter und Gebiet gezählt. Der Item-Tooltip
--- eines Fisches zeigt, in welchen Gebieten er beißt (aus Zones.lua), wie oft
+-- Fangbuch (alle Clients): Jeder Angelfang wird pro Charakter und Gebiet gezählt.
+-- Fisch-Tooltips (Classic-Clients wie WoW Forever): Der Item-Tooltip eines
+-- Fisches zeigt, in welchen Gebieten er beißt (aus Zones.lua), wie oft
 -- er gefangen wurde und wo am häufigsten.
 ---------------------------------------------------------------------------
 
@@ -66,8 +66,9 @@ local function RecordFishingLoot()
         local link = GetLootSlotLink(index)
         local itemID = link and tonumber(link:match("item:(%d+)"))
         if itemID then
-            local quantity = select(3, GetLootSlotInfo(index))
+            local _, _, quantity, _, quality = GetLootSlotInfo(index)
             quantity = (quantity and quantity > 0) and quantity or 1
+            local isNew = catches[itemID] == nil
             local entry = catches[itemID] or { n = 0 }
             catches[itemID] = entry
             entry.n = entry.n + quantity
@@ -76,9 +77,10 @@ local function RecordFishingLoot()
                 entry.zones[zoneID] = (entry.zones[zoneID] or 0) + quantity
             end
             sessionCatches[itemID] = (sessionCatches[itemID] or 0) + quantity
+            ns.OnFishCaught(link, quantity, quality, isNew)
         end
     end
-    if ns.UpdateMapInfo then
+    if ns.UpdateMapInfo and not ns.IS_RETAIL then
         ns.UpdateMapInfo()
     end
 end
@@ -225,10 +227,11 @@ eventFrame:SetScript("OnEvent", function(_, event)
 end)
 
 function ns.InitFishTooltip()
-    -- Die Gebietsdaten gelten nur für die Classic-Welt
-    if ns.IS_RETAIL then return end
     eventFrame:RegisterEvent("LOOT_READY")
     eventFrame:RegisterEvent("LOOT_OPENED")
     eventFrame:RegisterEvent("LOOT_CLOSED")
-    HookTooltips()
+    -- Die Gebietsdaten der Tooltips gelten nur für die Classic-Welt
+    if not ns.IS_RETAIL then
+        HookTooltips()
+    end
 end

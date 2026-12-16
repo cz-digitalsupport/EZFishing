@@ -2226,6 +2226,89 @@ AddStrings("zhTW", {
     VERSION_INFO = "已安裝版本：%s",
 })
 
+---------------------------------------------------------------------------
+-- Zusammenfassung nach dem Angeln
+---------------------------------------------------------------------------
+AddStrings("enUS", {
+    OPT_SESSION_SUMMARY = "Summary after fishing",
+    OPT_SESSION_SUMMARY_DESC = "When you put your fishing pole away or stop fishing for 3 minutes, a short chat message shows your catches, fishing time, catches per hour and everything this character caught for the first time. Gray junk is not counted.",
+    SESSION_SUMMARY = "Fishing trip – catches: %d · time: %d min",
+    SESSION_RATE = "per hour: %d",
+    SESSION_NEW = "Caught for the first time: %s",
+})
+
+AddStrings("deDE", {
+    OPT_SESSION_SUMMARY = "Zusammenfassung nach dem Angeln",
+    OPT_SESSION_SUMMARY_DESC = "Legst du die Angel ab oder angelst 3 Minuten lang nicht, zeigt eine kurze Chat-Nachricht deine Fänge, die Angelzeit, die Fänge pro Stunde und alles, was dieser Charakter zum ersten Mal gefangen hat. Grauer Beifang zählt nicht mit.",
+    SESSION_SUMMARY = "Angelrunde – Fänge: %d · Zeit: %d Min.",
+    SESSION_RATE = "pro Stunde: %d",
+    SESSION_NEW = "Zum ersten Mal gefangen: %s",
+})
+
+AddStrings("frFR", {
+    OPT_SESSION_SUMMARY = "Résumé après la pêche",
+    OPT_SESSION_SUMMARY_DESC = "Lorsque vous rangez votre canne ou ne pêchez pas pendant 3 minutes, un court message dans le chat indique vos prises, le temps de pêche, les prises par heure et tout ce que ce personnage a pêché pour la première fois. Les objets gris ne sont pas comptés.",
+    SESSION_SUMMARY = "Partie de pêche – prises : %d · temps : %d min",
+    SESSION_RATE = "par heure : %d",
+    SESSION_NEW = "Pêché pour la première fois : %s",
+})
+
+AddStrings("esES", {
+    OPT_SESSION_SUMMARY = "Resumen después de pescar",
+    OPT_SESSION_SUMMARY_DESC = "Cuando guardas la caña o pasas 3 minutos sin pescar, un breve mensaje en el chat muestra tus capturas, el tiempo de pesca, las capturas por hora y todo lo que este personaje ha pescado por primera vez. Los objetos grises no cuentan.",
+    SESSION_SUMMARY = "Sesión de pesca – capturas: %d · tiempo: %d min",
+    SESSION_RATE = "por hora: %d",
+    SESSION_NEW = "Pescado por primera vez: %s",
+})
+
+AddStrings("itIT", {
+    OPT_SESSION_SUMMARY = "Riepilogo dopo la pesca",
+    OPT_SESSION_SUMMARY_DESC = "Quando riponi la canna o non peschi per 3 minuti, un breve messaggio in chat mostra le catture, il tempo di pesca, le catture all'ora e tutto ciò che questo personaggio ha pescato per la prima volta. Gli oggetti grigi non vengono contati.",
+    SESSION_SUMMARY = "Sessione di pesca – catture: %d · tempo: %d min",
+    SESSION_RATE = "all'ora: %d",
+    SESSION_NEW = "Pescato per la prima volta: %s",
+})
+
+AddStrings("ptBR", {
+    OPT_SESSION_SUMMARY = "Resumo após a pesca",
+    OPT_SESSION_SUMMARY_DESC = "Quando você guarda a vara ou fica 3 minutos sem pescar, uma breve mensagem no chat mostra suas capturas, o tempo de pesca, as capturas por hora e tudo o que este personagem pescou pela primeira vez. Itens cinza não são contados.",
+    SESSION_SUMMARY = "Pescaria – capturas: %d · tempo: %d min",
+    SESSION_RATE = "por hora: %d",
+    SESSION_NEW = "Pescado pela primeira vez: %s",
+})
+
+AddStrings("ruRU", {
+    OPT_SESSION_SUMMARY = "Итоги после рыбалки",
+    OPT_SESSION_SUMMARY_DESC = "Когда вы убираете удочку или не рыбачите 3 минуты, короткое сообщение в чате показывает улов, время рыбалки, улов в час и всё, что этот персонаж поймал впервые. Серый хлам не учитывается.",
+    SESSION_SUMMARY = "Рыбалка – улов: %d · время: %d мин.",
+    SESSION_RATE = "в час: %d",
+    SESSION_NEW = "Поймано впервые: %s",
+})
+
+AddStrings("koKR", {
+    OPT_SESSION_SUMMARY = "낚시 후 요약",
+    OPT_SESSION_SUMMARY_DESC = "낚싯대를 해제하거나 3분 동안 낚시하지 않으면 낚은 수, 낚시 시간, 시간당 낚은 수, 이 캐릭터가 처음 낚은 것을 짧은 대화창 메시지로 보여 줍니다. 회색 잡동사니는 세지 않습니다.",
+    SESSION_SUMMARY = "낚시 기록 – 낚은 수: %d · 시간: %d분",
+    SESSION_RATE = "시간당: %d",
+    SESSION_NEW = "처음 낚음: %s",
+})
+
+AddStrings("zhCN", {
+    OPT_SESSION_SUMMARY = "钓鱼后显示总结",
+    OPT_SESSION_SUMMARY_DESC = "收起鱼竿或 3 分钟没有钓鱼时，会在聊天窗口简短显示渔获数量、钓鱼时间、每小时渔获以及此角色首次钓到的物品。灰色垃圾不计入。",
+    SESSION_SUMMARY = "本次钓鱼 – 渔获：%d · 时间：%d 分钟",
+    SESSION_RATE = "每小时：%d",
+    SESSION_NEW = "首次钓到：%s",
+})
+
+AddStrings("zhTW", {
+    OPT_SESSION_SUMMARY = "釣魚後顯示總結",
+    OPT_SESSION_SUMMARY_DESC = "收起魚竿或 3 分鐘沒有釣魚時，會在聊天視窗簡短顯示漁獲數量、釣魚時間、每小時漁獲以及此角色首次釣到的物品。灰色垃圾不計入。",
+    SESSION_SUMMARY = "本次釣魚 – 漁獲：%d · 時間：%d 分鐘",
+    SESSION_RATE = "每小時：%d",
+    SESSION_NEW = "首次釣到：%s",
+})
+
 -- Englisch als Basis, danach die Sprache des Clients darüberlegen
 for key, value in pairs(translations.enUS) do
     L[key] = value
